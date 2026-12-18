@@ -1,0 +1,31 @@
+cond,name,n,EENS,fail_real,fail_ev,ev,worst
+"8 in-window + 8 out-of-window, pre-charge",H2+4@0.7 f0.5/0.8,35,392.78,35,123,560,279.65
+"8 in-window + 8 out-of-window, pre-charge",H2+6@0.7 f0.5/0.8,35,341.92,35,113,560,279.65
+"8 in-window + 8 out-of-window, pre-charge",H3+3@0.5 f0.5/0.9,35,387.67,34,122,560,270.5
+"8 in-window + 8 out-of-window, pre-charge",Li5h f0.8,35,383.41,34,125,560,268.0
+"8 in-window + 8 out-of-window, pre-charge",Li7h f0.6,35,348.01,34,117,560,268.32
+"8 in-window + 8 out-of-window, pre-charge",LiLi2+4@0.7 f0.5/0.8,35,358.77,34,118,560,268.16
+"8 in-window + 8 out-of-window, static floor",H2+4@0.7 f0.5/0.8,35,0.0,0,0,560,0.0
+"8 in-window + 8 out-of-window, static floor",H2+6@0.7 f0.5/0.8,35,0.0,0,0,560,0.0
+"8 in-window + 8 out-of-window, static floor",H3+3@0.5 f0.5/0.9,35,0.0,0,0,560,0.0
+"8 in-window + 8 out-of-window, static floor",Li5h f0.8,35,0.0,0,0,560,0.0
+"8 in-window + 8 out-of-window, static floor",Li7h f0.6,35,0.0,0,0,560,0.0
+"8 in-window + 8 out-of-window, static floor",LiLi2+4@0.7 f0.5/0.8,35,0.0,0,0,560,0.0
+Li-ion power 0.8P + SOH 0.8 + round-trip 0.86,H2+4@0.7 f0.5/0.8,10,0.0,0,0,80,0.0
+Li-ion power 0.8P + SOH 0.8 + round-trip 0.86,H2+6@0.7 f0.5/0.8,10,0.0,0,0,80,0.0
+Li-ion power 0.8P + SOH 0.8 + round-trip 0.86,H3+3@0.5 f0.5/0.9,10,0.0,0,0,80,0.0
+Li-ion power 0.8P + SOH 0.8 + round-trip 0.86,Li5h f0.8,10,0.93,2,2,80,5.87
+Li-ion power 0.8P + SOH 0.8 + round-trip 0.86,Li7h f0.6,10,0.0,0,0,80,0.0
+Li-ion power 0.8P + SOH 0.8 + round-trip 0.86,LiLi2+4@0.7 f0.5/0.8,10,0.0,0,0,80,0.0
+"VRFB energy -12 %, power -10 % (cold)",H2+4@0.7 f0.5/0.8,10,0.0,0,0,80,0.0
+"VRFB energy -12 %, power -10 % (cold)",H2+6@0.7 f0.5/0.8,10,0.0,0,0,80,0.0
+"VRFB energy -12 %, power -10 % (cold)",H3+3@0.5 f0.5/0.9,10,0.0,0,0,80,0.0
+VRFB round-trip 0.70,H2+4@0.7 f0.5/0.8,10,0.0,0,0,80,0.0
+VRFB round-trip 0.70,H2+6@0.7 f0.5/0.8,10,0.0,0,0,80,0.0
+VRFB round-trip 0.70,H3+3@0.5 f0.5/0.9,10,0.0,0,0,80,0.0
+import limit 1.1P + consecutive,H2+4@0.7 f0.5/0.8,10,0.0,0,0,80,0.0
+import limit 1.1P + consecutive,H2+6@0.7 f0.5/0.8,10,0.0,0,0,80,0.0
+import limit 1.1P + consecutive,H3+3@0.5 f0.5/0.9,10,0.0,0,0,80,0.0
+import limit 1.1P + consecutive,Li5h f0.8,10,0.0,0,0,80,0.0
+import limit 1.1P + consecutive,Li7h f0.6,10,0.0,0,0,80,0.0
+import limit 1.1P + consecutive,LiLi2+4@0.7 f0.5/0.8,10,0.0,0,0,80,0.0

@@ -1,0 +1,23 @@
+cond,Li6h f0.5,Li6h f0.6,Li7h f0.5,Li7h f0.6,LiLi2+5@0.7 f0.5/0.6,LiLi2+6@0.7 f0.5/0.5,H2+4@0.5 f0.5/0.9,H3+3@0.5 f0.5/0.8,H2+6@0.5 f0.5/0.8,H2+6@0.7 f0.5/0.8
+12 events/yr,3,0,0,0,0,0,0,0,0,0
+24 events/yr,4,0,0,0,0,0,0,0,0,0
+52 events/yr,8,0,0,0,0,0,1,0,1,0
+8 in-window + 2 unannounced any-time,3,1,1,1,1,1,1,1,1,1
+"8 in-window + 2 unannounced, static floor",2,0,0,0,0,0,0,0,0,0
+EOL SOH 0.8,4,2,2,0,0,0,0,0,0,0
+PV output x0.5 (low-PV year),2,0,0,0,0,0,0,0,0,0
+SOH 0.8 + Li-ion round-trip 0.86,6,3,2,0,1,1,0,0,0,0
+combined: SOH 0.8 + long + lead 2 h,14,14,12,12,12,12,12,12,12,12
+consecutive-day events,1,0,0,0,0,0,0,0,0,0
+deeper cap 0.20,2,0,2,0,0,0,2,0,2,0
+"held-out base, static floor",2,0,0,0,0,0,0,0,0,0
+import limit 1.0P,2,0,0,0,0,0,0,0,0,0
+import limit 1.0P + consecutive,1,0,0,0,0,0,1,1,1,1
+import limit 1.1P,2,0,0,0,0,0,0,0,0,0
+lead 2 h,11,11,11,11,10,10,11,11,11,11
+lead 2 h + static floor,2,0,0,0,0,0,0,0,0,0
+long events 5-6 h,2,0,0,0,0,0,0,0,0,0
+no notice + static floor,2,0,0,0,0,0,0,0,0,0
+no pre-charge (lead 0),13,13,13,13,13,13,13,13,13,13
+"notice U(0,6) h",5,4,4,4,4,4,6,5,6,5
+"notice U(2,6) h",3,2,2,2,1,1,4,3,4,3

@@ -1,0 +1,31 @@
+item,value
+NPC_Li_0.03,922.0
+NPC_HY_0.03,971.8
+prem_0.03,5.4
+NPC_Li_0.05,821.5
+NPC_HY_0.05,873.7
+prem_0.05,6.35
+NPC_Li_0.08,710.8
+NPC_HY_0.08,765.2
+prem_0.08,7.66
+prem_aug,10.46
+prem_resid,5.77
+gap,52.1
+VRFB_all_x,0.521
+stack_x,None
+gap_free_stack,16.0
+elec_x,0.009
+gap_free_elec,-0.5
+elec_tank_x,0.282
+Li_cost_x,1.444
+Li_aging_x,1.421
+lease_be,0.001
+gap_resid_100,41.9
+gap_resid_0,67.5
+stack_life,"{8: 876.1, 12: 873.7, 20: 862.5}"
+eta_li_life,7.02
+T_set_15.0,"(780.9, 853.0)"
+T_set_17.5,"(802.3, 855.9)"
+T_set_20.0,"(809.0, 858.8)"
+T_set_22.5,"(815.4, 861.6)"
+T_set_25.0,"(821.5, 873.7)"

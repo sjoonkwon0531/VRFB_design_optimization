@@ -1,0 +1,3 @@
+Archivo Narrow (Omnibus-Type), SIL Open Font License 1.1, https://github.com/google/fonts/tree/main/ofl/archivonarrow
+Static instances (Regular/Bold/Italic/BoldItalic) generated from the variable font with fontTools for reproducible figure rendering.
+Used in the manuscript figures as an open metric-class substitute for Arial Narrow.

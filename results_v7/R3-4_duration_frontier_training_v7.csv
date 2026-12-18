@@ -1,0 +1,25 @@
+D,arch,mode,n_designs,n_zero,best,npc,second,npc2,min_EENS_if_none,at_edge
+8,Li+Li,precharge,5,3,LiLi2+4@0.7 f0.5/0.8,840.5,LiLi2+6@0.7 f0.5/0.8,864.3,0.0,
+8,Li+Li,reserve-only,3,3,LiLi2+4@0.7 f0.5/0.8,902.8,LiLi2+6@0.7 f0.5/0.8,968.0,0.0,E2 min
+8,Li+Li,static,3,3,LiLi2+4@0.7 f0.5/0.8,902.6,LiLi2+6@0.7 f0.5/0.8,961.3,0.0,E2 min
+8,Li+VRFB,precharge,45,18,H2+4@0.7 f0.5/0.9,870.1,H2+4@0.7 f0.8/0.9,880.5,0.0,
+8,Li+VRFB,reserve-only,30,14,H3+3@0.7 f0.5/0.9,906.9,H3+3@0.9 f0.5/0.9,921.5,0.0,
+8,Li+VRFB,static,30,18,H2+4@0.5 f0.5/0.9,909.5,H2+4@0.7 f0.5/0.9,924.2,0.0,P2 min
+8,Li-only,precharge,28,20,Li7h f0.6,823.1,Li6h f0.7,828.9,0.0,
+8,Li-only,static,24,16,Li6h f0.7,882.0,Li7h f0.6,882.3,0.0,
+10,Li+Li,precharge,3,0,-,,-,,3.08,
+10,Li+Li,reserve-only,5,3,LiLi2+6@0.7 f0.5/0.8,968.0,LiLi2+8@0.7 f0.5/0.8,1033.2,0.0,
+10,Li+Li,static,5,3,LiLi2+6@0.7 f0.5/0.8,961.3,LiLi2+8@0.7 f0.5/0.8,1001.0,0.0,
+10,Li+VRFB,precharge,45,0,-,,-,,0.87,
+10,Li+VRFB,reserve-only,30,16,H2+5@0.7 f0.5/0.9,949.1,H3+5@0.7 f0.5/0.9,960.1,0.0,
+10,Li+VRFB,static,30,21,H3+5@0.5 f0.5/0.9,949.1,H2+6@0.5 f0.5/0.9,956.7,0.0,P2 min
+10,Li-only,precharge,28,21,Li8h f0.7,849.7,Li8h f0.8,852.6,0.0,
+10,Li-only,static,24,17,Li9h f0.6,924.8,Li8h f0.7,928.1,0.0,
+12,Li+Li,precharge,3,0,-,,-,,31.72,
+12,Li+Li,reserve-only,5,4,LiLi2+6@0.7 f0.5/0.8,967.8,LiLi2+8@0.7 f0.5/0.8,1033.1,0.0,
+12,Li+Li,static,5,3,LiLi2+8@0.7 f0.5/0.8,1000.9,LiLi2+10@0.7 f0.5/0.8,1049.9,0.0,
+12,Li+VRFB,precharge,45,0,-,,-,,28.82,
+12,Li+VRFB,reserve-only,42,20,H2+6@0.7 f0.5/0.9,975.6,H3+6@0.7 f0.5/0.9,986.7,0.0,
+12,Li+VRFB,static,42,27,H3+6@0.5 f0.5/0.9,973.0,H2+7@0.5 f0.5/0.9,980.5,0.0,P2 min
+12,Li-only,precharge,28,0,-,,-,,3.35,
+12,Li-only,static,36,21,Li9h f0.7,951.5,Li11h f0.6,969.7,0.0,

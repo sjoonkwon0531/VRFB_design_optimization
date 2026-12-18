@@ -1,0 +1,14 @@
+{
+ "n": 560,
+ "fail": 3,
+ "fail_chiE_lt1": 3,
+ "ok_chiE_lt1": 0,
+ "min_chiE_ok": 1.0466750997621785,
+ "max_chiE_fail": 0.9352083787543518,
+ "chiP_min": 1.7896257552197221,
+ "day_ratio_mean": 0.8637806765595495,
+ "day_ratio_min": 0.679294592597655,
+ "n_day": 196,
+ "chiR_lt1": 0.0,
+ "chiR_lt1_fail": 0.0
+}

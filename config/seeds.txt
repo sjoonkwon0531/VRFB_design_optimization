@@ -1,0 +1,3 @@
+realization i: load seed 100+100+1000*i (texture K=64), PV seed 200+100+1000*i, event seed 300+100+1000*i
+training: i=0..4 ; held-out: i=5..39 (stress tests on 5..9, 5..14 or 5..39 as stated in each table) ; new validation: i=40..339
+Tier B aggregation rng seed 7

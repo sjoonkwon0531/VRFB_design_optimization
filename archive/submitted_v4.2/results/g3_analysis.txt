@@ -1,0 +1,103 @@
+=== NPV (M$, mean of 3 seeds) by set-point; * = optimum ===
+
+-- Sterling VA (measured TMY)
+Li-only Li7h f0.5          20C:  805.8* (life 8.7, HVAC 1502)  25C:  818.2  (life 7.4, HVAC 1370)  30C:  852.7  (life 6.3, HVAC 1248)  35C:  867.6  (life 5.5, HVAC 1134)
+Li-only Li7h f0.6          20C:  810.3* (life 8.4, HVAC 1536)  25C:  822.7  (life 7.0, HVAC 1404)  30C:  859.0  (life 6.0, HVAC 1281)  35C:  874.2  (life 5.2, HVAC 1162)
+Li+Li 2+6@0.7 f0.5/0.5     20C:  829.9* (life 7.0, HVAC 1622)  25C:  857.2  (life 5.9, HVAC 1465)  30C:  877.4  (life 5.0, HVAC 1328)  35C:  911.3  (life 4.3, HVAC 1202)
+Li+VRFB 2+6@0.5 f0.5/0.8   20C:  896.7* (life 7.2, HVAC 500)  25C:  907.3  (life 6.0, HVAC 462)  30C:  912.1  (life 5.1, HVAC 426)  35C:  923.8  (life 4.4, HVAC 391)
+Li+VRFB 2+6@0.7 f0.5/0.8   20C:  901.5* (life 7.4, HVAC 473)  25C:  911.9  (life 6.2, HVAC 435)  30C:  916.7  (life 5.2, HVAC 399)  35C:  928.2  (life 4.5, HVAC 363)
+
+-- Tokyo (measured TMY)
+Li-only Li7h f0.5          20C:  806.7* (life 8.6, HVAC 1627)  25C:  819.2  (life 7.3, HVAC 1496)  30C:  854.8  (life 6.2, HVAC 1367)  35C:  870.4  (life 5.3, HVAC 1242)
+Li-only Li7h f0.6          20C:  811.1* (life 8.3, HVAC 1664)  25C:  823.7  (life 7.0, HVAC 1532)  30C:  860.6  (life 5.9, HVAC 1403)  35C:  876.2  (life 5.1, HVAC 1277)
+Li+Li 2+6@0.7 f0.5/0.5     20C:  837.1* (life 7.0, HVAC 1736)  25C:  858.6  (life 5.8, HVAC 1587)  30C:  879.4  (life 4.9, HVAC 1444)  35C:  915.0  (life 4.2, HVAC 1305)
+Li+VRFB 2+6@0.5 f0.5/0.8   20C:  897.4* (life 7.1, HVAC 542)  25C:  908.2  (life 6.0, HVAC 504)  30C:  913.0  (life 5.1, HVAC 466)  35C:  924.9  (life 4.4, HVAC 428)
+Li+VRFB 2+6@0.7 f0.5/0.8   20C:  902.3* (life 7.3, HVAC 514)  25C:  912.9  (life 6.1, HVAC 476)  30C:  917.8  (life 5.2, HVAC 438)  35C:  929.5  (life 4.5, HVAC 401)
+
+-- NEOM (synthetic TMY)
+Li-only Li7h f0.5          20C:  807.8* (life 8.6, HVAC 2079)  25C:  820.7  (life 7.2, HVAC 1925)  30C:  857.1  (life 6.1, HVAC 1774)  35C:  873.1  (life 5.2, HVAC 1627)
+Li-only Li7h f0.6          20C:  812.3* (life 8.2, HVAC 2118)  25C:  825.1  (life 6.9, HVAC 1964)  30C:  863.0  (life 5.8, HVAC 1812)  35C:  893.3  (life 5.0, HVAC 1665)
+Li+Li 2+6@0.7 f0.5/0.5     20C:  838.7* (life 6.9, HVAC 2219)  25C:  860.9  (life 5.8, HVAC 2045)  30C:  882.0  (life 4.9, HVAC 1877)  35C:  918.9  (life 4.2, HVAC 1712)
+Li+VRFB 2+6@0.5 f0.5/0.8   20C:  899.0* (life 7.1, HVAC 683)  25C:  909.8  (life 5.9, HVAC 639)  30C:  914.7  (life 5.0, HVAC 595)  35C:  926.7  (life 4.3, HVAC 552)
+Li+VRFB 2+6@0.7 f0.5/0.8   20C:  904.5* (life 7.3, HVAC 651)  25C:  915.2  (life 6.1, HVAC 607)  30C:  920.1  (life 5.2, HVAC 563)  35C:  932.0  (life 4.4, HVAC 520)
+
+-- Uppsala (synthetic TMY)
+Li-only Li7h f0.5          20C:  805.0* (life 8.8, HVAC 1263)  25C:  817.3  (life 7.4, HVAC 1137)  30C:  851.3  (life 6.4, HVAC 1023)  35C:  865.3  (life 5.6, HVAC 923)
+Li-only Li7h f0.6          20C:  809.6* (life 8.4, HVAC 1297)  25C:  821.8  (life 7.1, HVAC 1170)  30C:  857.6  (life 6.1, HVAC 1054)  35C:  872.4  (life 5.3, HVAC 945)
+Li+Li 2+6@0.7 f0.5/0.5     20C:  823.0* (life 7.0, HVAC 1378)  25C:  856.0  (life 5.9, HVAC 1232)  30C:  871.8  (life 5.0, HVAC 1104)  35C:  908.4  (life 4.3, HVAC 993)
+Li+VRFB 2+6@0.5 f0.5/0.8   20C:  895.7* (life 7.2, HVAC 422)  25C:  906.3  (life 6.1, HVAC 386)  30C:  911.0  (life 5.2, HVAC 352)  35C:  922.5  (life 4.5, HVAC 319)
+Li+VRFB 2+6@0.7 f0.5/0.8   20C:  900.1* (life 7.4, HVAC 398)  25C:  910.5  (life 6.2, HVAC 361)  30C:  915.3  (life 5.3, HVAC 327)  35C:  926.6  (life 4.6, HVAC 295)
+
+-- Hyderabad (synthetic TMY)
+Li-only Li7h f0.5          20C:  807.9* (life 8.6, HVAC 2062)  25C:  820.9  (life 7.1, HVAC 1906)  30C:  857.6  (life 6.0, HVAC 1752)  35C:  873.6  (life 5.2, HVAC 1603)
+Li-only Li7h f0.6          20C:  812.4* (life 8.2, HVAC 2105)  25C:  825.3  (life 6.8, HVAC 1949)  30C:  863.3  (life 5.8, HVAC 1795)  35C:  901.0  (life 5.0, HVAC 1646)
+Li+Li 2+6@0.7 f0.5/0.5     20C:  838.9* (life 6.9, HVAC 2207)  25C:  861.3  (life 5.8, HVAC 2029)  30C:  882.5  (life 4.9, HVAC 1858)  35C:  919.7  (life 4.2, HVAC 1692)
+Li+VRFB 2+6@0.5 f0.5/0.8   20C:  898.8* (life 7.1, HVAC 687)  25C:  909.7  (life 5.9, HVAC 642)  30C:  914.5  (life 5.0, HVAC 598)  35C:  926.6  (life 4.3, HVAC 554)
+Li+VRFB 2+6@0.7 f0.5/0.8   20C:  904.2* (life 7.3, HVAC 659)  25C:  914.9  (life 6.1, HVAC 615)  30C:  919.8  (life 5.1, HVAC 570)  35C:  931.7  (life 4.4, HVAC 527)
+
+-- Singapore (synthetic TMY)
+Li-only Li7h f0.5          20C:  808.0* (life 8.6, HVAC 2123)  25C:  821.2  (life 7.1, HVAC 1963)  30C:  858.0  (life 6.0, HVAC 1805)  35C:  874.2  (life 5.1, HVAC 1651)
+Li-only Li7h f0.6          20C:  812.5* (life 8.2, HVAC 2171)  25C:  825.5  (life 6.8, HVAC 2011)  30C:  863.8  (life 5.8, HVAC 1852)  35C:  901.8  (life 4.9, HVAC 1698)
+Li+Li 2+6@0.7 f0.5/0.5     20C:  839.0* (life 6.9, HVAC 2279)  25C:  861.6  (life 5.8, HVAC 2096)  30C:  883.2  (life 4.9, HVAC 1917)  35C:  920.7  (life 4.2, HVAC 1747)
+Li+VRFB 2+6@0.5 f0.5/0.8   20C:  899.5* (life 7.1, HVAC 703)  25C:  910.4  (life 5.9, HVAC 657)  30C:  915.3  (life 5.0, HVAC 612)  35C:  927.4  (life 4.3, HVAC 568)
+Li+VRFB 2+6@0.7 f0.5/0.8   20C:  905.0* (life 7.3, HVAC 677)  25C:  915.8  (life 6.1, HVAC 631)  30C:  920.7  (life 5.1, HVAC 586)  35C:  932.7  (life 4.4, HVAC 541)
+
+=== ranking at each design's own optimal set-point ===
+Sterling VA (measured TMY)   Li-only best   805.8  Li+Li   829.9  hybrid best   896.7  hybrid premium +11.3%
+Tokyo (measured TMY)         Li-only best   806.7  Li+Li   837.1  hybrid best   897.4  hybrid premium +11.2%
+NEOM (synthetic TMY)         Li-only best   807.8  Li+Li   838.7  hybrid best   899.0  hybrid premium +11.3%
+Uppsala (synthetic TMY)      Li-only best   805.0  Li+Li   823.0  hybrid best   895.7  hybrid premium +11.3%
+Hyderabad (synthetic TMY)    Li-only best   807.9  Li+Li   838.9  hybrid best   898.8  hybrid premium +11.2%
+Singapore (synthetic TMY)    Li-only best   808.0  Li+Li   839.0  hybrid best   899.5  hybrid premium +11.3%
+
+=== breakeven levers (Li7h f0.6 vs H2+6@0.7 f0.5/0.8, both EOL-robust firm designs; each at its optimal set-point) ===
+Sterling VA (measured TMY)   Tset Li 20/hy 20  NPV 810.3 vs 901.5  breakeven VRFB cost x0.43  breakeven Li ageing x2.10
+Tokyo (measured TMY)         Tset Li 20/hy 20  NPV 811.1 vs 902.3  breakeven VRFB cost x0.43  breakeven Li ageing x2.08
+NEOM (synthetic TMY)         Tset Li 20/hy 20  NPV 812.3 vs 904.5  breakeven VRFB cost x0.42  breakeven Li ageing x2.06
+Uppsala (synthetic TMY)      Tset Li 20/hy 20  NPV 809.6 vs 900.1  breakeven VRFB cost x0.43  breakeven Li ageing x2.11
+Hyderabad (synthetic TMY)    Tset Li 20/hy 20  NPV 812.4 vs 904.2  breakeven VRFB cost x0.42  breakeven Li ageing x2.06
+Singapore (synthetic TMY)    Tset Li 20/hy 20  NPV 812.5 vs 905.0  breakeven VRFB cost x0.42  breakeven Li ageing x2.06
+
+=== 2-D map: winner (H=hybrid, L=Li-only) over VRFB cost multiplier x Li ageing multiplier, at optimal set-points ===
+Sterling VA (measured TMY)
+  age x1.0: L   +11 L   +27 L   +43 L   +51 L   +59 L   +75 L   +91
+  age x1.5: H   -22 H    -6 L   +10 L   +18 L   +26 L   +42 L   +58
+  age x2.0: H   -61 H   -45 H   -29 H   -21 H   -13 L    +3 L   +19
+  age x3.0: H  -157 H  -141 H  -125 H  -117 H  -109 H   -93 H   -77
+  age x4.0: H  -237 H  -221 H  -206 H  -198 H  -190 H  -174 H  -158
+Tokyo (measured TMY)
+  age x1.0: L   +11 L   +27 L   +43 L   +51 L   +59 L   +75 L   +91
+  age x1.5: H   -22 H    -6 L   +10 L   +18 L   +26 L   +42 L   +58
+  age x2.0: H   -61 H   -45 H   -29 H   -21 H   -13 L    +3 L   +18
+  age x3.0: H  -158 H  -142 H  -126 H  -118 H  -110 H   -94 H   -78
+  age x4.0: H  -237 H  -221 H  -205 H  -197 H  -189 H  -173 H  -157
+NEOM (synthetic TMY)
+  age x1.0: L   +12 L   +28 L   +44 L   +52 L   +60 L   +76 L   +92
+  age x1.5: H   -21 H    -5 L   +11 L   +19 L   +27 L   +43 L   +59
+  age x2.0: H   -61 H   -45 H   -29 H   -21 H   -13 L    +3 L   +19
+  age x3.0: H  -158 H  -142 H  -126 H  -118 H  -110 H   -94 H   -78
+  age x4.0: H  -238 H  -222 H  -206 H  -198 H  -190 H  -174 H  -158
+Uppsala (synthetic TMY)
+  age x1.0: L   +11 L   +27 L   +43 L   +51 L   +59 L   +75 L   +91
+  age x1.5: H   -22 H    -6 L   +10 L   +18 L   +26 L   +42 L   +58
+  age x2.0: H   -61 H   -45 H   -29 H   -21 H   -13 L    +3 L   +19
+  age x3.0: H  -156 H  -140 H  -124 H  -117 H  -109 H   -93 H   -77
+  age x4.0: H  -237 H  -221 H  -205 H  -197 H  -189 H  -173 H  -157
+Hyderabad (synthetic TMY)
+  age x1.0: L   +12 L   +28 L   +44 L   +52 L   +60 L   +76 L   +92
+  age x1.5: H   -21 H    -5 L   +10 L   +18 L   +26 L   +42 L   +58
+  age x2.0: H   -61 H   -45 H   -29 H   -21 H   -13 L    +3 L   +19
+  age x3.0: H  -158 H  -142 H  -126 H  -118 H  -110 H   -95 H   -79
+  age x4.0: H  -238 H  -222 H  -206 H  -198 H  -190 H  -174 H  -158
+Singapore (synthetic TMY)
+  age x1.0: L   +13 L   +29 L   +45 L   +53 L   +61 L   +77 L   +93
+  age x1.5: H   -21 H    -5 L   +11 L   +19 L   +27 L   +43 L   +59
+  age x2.0: H   -60 H   -44 H   -29 H   -21 H   -13 L    +3 L   +19
+  age x3.0: H  -158 H  -142 H  -126 H  -118 H  -110 H   -94 H   -78
+  age x4.0: H  -237 H  -221 H  -206 H  -198 H  -190 H  -174 H  -158
+
+=== finite cooling capacity sensitivity (NPV, mean 3 seeds) ===
+Sterling VA (measured TMY) Li-only Li7h f0.6 {'1.0': (924.1, 74.2, 4.18, 700), '2.0': (823.7, 30.8, 6.91, 1400), '4.0': (822.7, 25.0, 7.04, 2341), 'None': (822.7, 25.0, 7.04, 2341)}
+Sterling VA (measured TMY) Li+VRFB 2+6@0.7 f0.5/0.8 {'1.0': (944.5, 77.1, 3.54, 200), '2.0': (912.8, 39.1, 5.88, 400), '4.0': (911.7, 31.8, 6.12, 800), 'None': (911.9, 25.0, 6.17, 2100)}
+NEOM (synthetic TMY) Li-only Li7h f0.6 {'1.0': (977.2, 83.3, 3.45, 700), '2.0': (848.7, 31.7, 6.65, 1400), '4.0': (825.1, 25.0, 6.86, 2423), 'None': (825.1, 25.0, 6.86, 2423)}
+NEOM (synthetic TMY) Li+VRFB 2+6@0.7 f0.5/0.8 {'1.0': (963.8, 85.4, 2.93, 200), '2.0': (916.4, 40.6, 5.73, 400), '4.0': (915.0, 32.2, 6.04, 800), 'None': (915.2, 25.0, 6.08, 2138)}

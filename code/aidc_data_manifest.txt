@@ -1,0 +1,20 @@
+aidc_data/IMG_B200_bs128.csv
+aidc_data/IMG_B200_bs512.csv
+aidc_data/IMG_B200_img128.csv
+aidc_data/IMG_B200_model512.csv
+aidc_data/IMG_H100_bs512.csv
+aidc_data/LLM_B200_1B_bs16.csv
+aidc_data/LLM_B200_8B_bs2.csv
+aidc_data/LLM_B200_8B_bs32.csv
+aidc_data/LLM_B200_8B_seq4096.csv
+aidc_data/LLM_H100_8B_bs32.csv
+IMG_B200_bs128.csv -> Image Generation Diffusion Models/B200/Batch_size_impact/Image_generation_B200_8GPU_Node_ModelSize128_ImageSize32_BatchSize128.csv
+IMG_B200_bs512.csv -> Image Generation Diffusion Models/B200/Batch_size_impact/Image_generation_B200_8GPU_Node_ModelSize128_ImageSize32_BatchSize512.csv
+IMG_B200_img128.csv -> Image Generation Diffusion Models/B200/Image_size_impact/Image_generation_B200_8GPU_Node_ModelSize128_ImageSize128_BatchSize128.csv
+IMG_B200_model512.csv -> Image Generation Diffusion Models/B200/Model_size_impact/Image_generation_B200_8GPU_Node_ModelSize512_ImageSize32_BatchSize128.csv
+IMG_H100_bs512.csv -> Image Generation Diffusion Models/H100/Batch_size_impact/Image_generation_H100_8GPU_Node_ModelSize128_ImageSize32_BatchSize512.csv
+LLM_B200_1B_bs16.csv -> Text Generation LLMs/B200/Model_Size/LLM_B200_8GPU_Node_Lamma1B_SeqLength2048_Deepspeedds_z3_BatchSize16.csv
+LLM_B200_8B_bs2.csv -> Text Generation LLMs/B200/Batch_size/LLM_B200_8GPU_Node_Lamma8B_SeqLength2048_Deepspeedds_z3_BatchSize2.csv
+LLM_B200_8B_bs32.csv -> Text Generation LLMs/B200/Batch_size/LLM_B200_8GPU_Node_Lamma8B_SeqLength2048_Deepspeedds_z3_BatchSize32.csv
+LLM_B200_8B_seq4096.csv -> Text Generation LLMs/B200/Sequance_length_cut/LLM_B200_8GPU_Node_Lamma8B_SeqLength4096_Deepspeedds_z3_BatchSize16.csv
+LLM_H100_8B_bs32.csv -> Text Generation LLMs/H100/Batch_size/LLM_H100_8GPU_Node_Lamma8B_SeqLength2048_Deepspeedds_z3_BatchSize32.csv

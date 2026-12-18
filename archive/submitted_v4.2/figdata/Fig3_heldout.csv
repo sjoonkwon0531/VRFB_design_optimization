@@ -1,0 +1,79 @@
+condition,design,EENS_mean,worst_event_MWh,events_ENS_gt1,events_total
+held-out base,Li-only Li7h f0.5,0.000,0.000,0,40
+held-out base,Li-only Li7h f0.6,0.000,0.000,0,40
+held-out base,Li-only Li8h f0.5,0.000,0.000,0,40
+held-out base,Li+Li 2+6@0.7 f0.5/0.5,0.000,0.000,0,40
+held-out base,Li+VRFB 2+6@0.5 f0.5/0.8,0.000,0.000,0,40
+held-out base,Li+VRFB 2+6@0.7 f0.5/0.8,0.000,0.000,0,40
+consecutive-day events,Li-only Li7h f0.5,0.000,0.000,0,40
+consecutive-day events,Li-only Li7h f0.6,0.000,0.000,0,40
+consecutive-day events,Li-only Li8h f0.5,0.000,0.000,0,40
+consecutive-day events,Li+Li 2+6@0.7 f0.5/0.5,0.000,0.000,0,40
+consecutive-day events,Li+VRFB 2+6@0.5 f0.5/0.8,0.000,0.000,0,40
+consecutive-day events,Li+VRFB 2+6@0.7 f0.5/0.8,0.000,0.000,0,40
+long events 5-6 h,Li-only Li7h f0.5,0.000,0.000,0,40
+long events 5-6 h,Li-only Li7h f0.6,0.000,0.000,0,40
+long events 5-6 h,Li-only Li8h f0.5,0.000,0.000,0,40
+long events 5-6 h,Li+Li 2+6@0.7 f0.5/0.5,0.000,0.000,0,40
+long events 5-6 h,Li+VRFB 2+6@0.5 f0.5/0.8,0.000,0.000,0,40
+long events 5-6 h,Li+VRFB 2+6@0.7 f0.5/0.8,0.000,0.000,0,40
+12 events/yr,Li-only Li7h f0.5,0.000,0.000,0,60
+12 events/yr,Li-only Li7h f0.6,0.000,0.000,0,60
+12 events/yr,Li-only Li8h f0.5,0.000,0.000,0,60
+12 events/yr,Li+Li 2+6@0.7 f0.5/0.5,0.000,0.000,0,60
+12 events/yr,Li+VRFB 2+6@0.5 f0.5/0.8,0.000,0.000,0,60
+12 events/yr,Li+VRFB 2+6@0.7 f0.5/0.8,0.000,0.000,0,60
+deeper cap 0.20,Li-only Li7h f0.5,1.790,8.734,1,40
+deeper cap 0.20,Li-only Li7h f0.6,0.000,0.000,0,40
+deeper cap 0.20,Li-only Li8h f0.5,0.000,0.000,0,40
+deeper cap 0.20,Li+Li 2+6@0.7 f0.5/0.5,0.408,2.042,1,40
+deeper cap 0.20,Li+VRFB 2+6@0.5 f0.5/0.8,6.950,20.991,2,40
+deeper cap 0.20,Li+VRFB 2+6@0.7 f0.5/0.8,0.000,0.000,0,40
+import limit 1.1P,Li-only Li7h f0.5,0.000,0.000,0,40
+import limit 1.1P,Li-only Li7h f0.6,0.000,0.000,0,40
+import limit 1.1P,Li-only Li8h f0.5,0.000,0.000,0,40
+import limit 1.1P,Li+Li 2+6@0.7 f0.5/0.5,0.000,0.000,0,40
+import limit 1.1P,Li+VRFB 2+6@0.5 f0.5/0.8,0.000,0.000,0,40
+import limit 1.1P,Li+VRFB 2+6@0.7 f0.5/0.8,0.000,0.000,0,40
+EOL SOH 0.8,Li-only Li7h f0.5,11.509,32.545,2,40
+EOL SOH 0.8,Li-only Li7h f0.6,0.000,0.000,0,40
+EOL SOH 0.8,Li-only Li8h f0.5,0.000,0.000,0,40
+EOL SOH 0.8,Li+Li 2+6@0.7 f0.5/0.5,19.340,49.218,2,40
+EOL SOH 0.8,Li+VRFB 2+6@0.5 f0.5/0.8,0.000,0.000,0,40
+EOL SOH 0.8,Li+VRFB 2+6@0.7 f0.5/0.8,0.000,0.000,0,40
+lead 2 h,Li-only Li7h f0.5,156.386,141.083,11,40
+lead 2 h,Li-only Li7h f0.6,156.386,141.083,11,40
+lead 2 h,Li-only Li8h f0.5,156.411,141.180,11,40
+lead 2 h,Li+Li 2+6@0.7 f0.5/0.5,209.088,158.875,12,40
+lead 2 h,Li+VRFB 2+6@0.5 f0.5/0.8,202.151,151.547,11,40
+lead 2 h,Li+VRFB 2+6@0.7 f0.5/0.8,248.284,174.335,12,40
+no pre-charge (lead 0),Li-only Li7h f0.5,492.758,299.771,13,40
+no pre-charge (lead 0),Li-only Li7h f0.6,492.758,299.771,13,40
+no pre-charge (lead 0),Li-only Li8h f0.5,492.991,300.029,13,40
+no pre-charge (lead 0),Li+Li 2+6@0.7 f0.5/0.5,498.813,299.566,13,40
+no pre-charge (lead 0),Li+VRFB 2+6@0.5 f0.5/0.8,503.863,299.896,13,40
+no pre-charge (lead 0),Li+VRFB 2+6@0.7 f0.5/0.8,505.285,300.584,13,40
+combined: SOH 0.8 + long + lead 2 h,Li-only Li7h f0.5,270.758,155.056,12,40
+combined: SOH 0.8 + long + lead 2 h,Li-only Li7h f0.6,270.759,155.056,12,40
+combined: SOH 0.8 + long + lead 2 h,Li-only Li8h f0.5,270.782,155.056,12,40
+combined: SOH 0.8 + long + lead 2 h,Li+Li 2+6@0.7 f0.5/0.5,338.758,184.049,13,40
+combined: SOH 0.8 + long + lead 2 h,Li+VRFB 2+6@0.5 f0.5/0.8,334.884,173.742,13,40
+combined: SOH 0.8 + long + lead 2 h,Li+VRFB 2+6@0.7 f0.5/0.8,375.483,199.800,13,40
+"held-out base, static floor",Li-only Li7h f0.5,0.000,0.000,0,40
+"held-out base, static floor",Li-only Li7h f0.6,0.000,0.000,0,40
+"held-out base, static floor",Li-only Li8h f0.5,0.000,0.000,0,40
+"held-out base, static floor",Li+Li 2+6@0.7 f0.5/0.5,0.000,0.000,0,40
+"held-out base, static floor",Li+VRFB 2+6@0.5 f0.5/0.8,0.000,0.000,0,40
+"held-out base, static floor",Li+VRFB 2+6@0.7 f0.5/0.8,0.000,0.000,0,40
+lead 2 h + static floor,Li-only Li7h f0.5,0.000,0.000,0,40
+lead 2 h + static floor,Li-only Li7h f0.6,0.000,0.000,0,40
+lead 2 h + static floor,Li-only Li8h f0.5,0.000,0.000,0,40
+lead 2 h + static floor,Li+Li 2+6@0.7 f0.5/0.5,0.000,0.000,0,40
+lead 2 h + static floor,Li+VRFB 2+6@0.5 f0.5/0.8,0.000,0.000,0,40
+lead 2 h + static floor,Li+VRFB 2+6@0.7 f0.5/0.8,0.000,0.000,0,40
+no notice + static floor,Li-only Li7h f0.5,0.000,0.000,0,40
+no notice + static floor,Li-only Li7h f0.6,0.000,0.000,0,40
+no notice + static floor,Li-only Li8h f0.5,0.000,0.000,0,40
+no notice + static floor,Li+Li 2+6@0.7 f0.5/0.5,0.000,0.000,0,40
+no notice + static floor,Li+VRFB 2+6@0.5 f0.5/0.8,0.000,0.000,0,40
+no notice + static floor,Li+VRFB 2+6@0.7 f0.5/0.8,0.000,0.000,0,40

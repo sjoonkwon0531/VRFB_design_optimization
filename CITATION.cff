@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article (under review) and this repository."
+title: "Reliability-constrained co-design of lithium-ion and vanadium-flow energy storage systems for grid-constrained AI data centers — simulation code and data"
+authors:
+  - family-names: Kwon
+    given-names: Seok Joon
+    affiliation: "Sungkyunkwan University (SKKU), School of Chemical Engineering; SKKU SIEST"
+    email: sjoonkwon@skku.edu
+version: v4.2
+date-released: 2026-09-26
+license: MIT
+repository-code: "https://github.com/sjoonkwon0531/VRFB_design_optimization"
+keywords: [AI data centre, vanadium redox flow battery, hybrid energy storage, grid curtailment, reliability-constrained design, LFP ageing]

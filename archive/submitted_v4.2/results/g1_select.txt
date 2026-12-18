@@ -1,0 +1,47 @@
+
+=== least-cost feasible design per architecture, EENS <= 1.0 MWh/yr on all 5 seeds ===
+Li-only  Li7h f0.5                    precharge split        NPV   818.8±3.3  EENS mean 0.000 max 0.000 worst-event 0.000  life 7.31  n_feasible=40
+Li+Li    LiLi2+6@0.7 f0.5/0.5         precharge split        NPV   857.7±3.1  EENS mean 0.000 max 0.000 worst-event 0.000  life 5.85  n_feasible=36
+Li+VRFB  H2+6@0.5 f0.5/0.8            precharge split        NPV   907.7±2.6  EENS mean 0.000 max 0.000 worst-event 0.000  life 6.00  n_feasible=48
+   Li-only  Li7h f0.6                    precharge split        NPV   823.3 EENS max 0.000
+   Li-only  Li7h f0.7                    precharge split        NPV   832.4 EENS max 0.000
+   Li-only  Li8h f0.4                    precharge split        NPV   834.7 EENS max 0.000
+   Li+Li    LiLi1+7@0.7 f0.5/0.5         precharge split        NPV   858.9 EENS max 0.000
+   Li+Li    LiLi2+6@0.7 f0.5/0.6         precharge split        NPV   861.6 EENS max 0.000
+   Li+Li    LiLi1+7@0.7 f0.5/0.6         precharge split        NPV   862.7 EENS max 0.000
+   Li+VRFB  H2+6@0.5 f0.5/0.7            precharge split        NPV   907.7 EENS max 0.000
+   Li+VRFB  H2+6@0.5 f0.5/0.6            precharge split        NPV   907.7 EENS max 0.000
+   Li+VRFB  H2+6@0.5 f0.5/0.5            precharge split        NPV   907.8 EENS max 0.000
+
+=== least-cost feasible design per architecture, EENS <= 10.0 MWh/yr on all 5 seeds ===
+Li-only  Li7h f0.5                    precharge split        NPV   818.8±3.3  EENS mean 0.000 max 0.000 worst-event 0.000  life 7.31  n_feasible=40
+Li+Li    LiLi2+6@0.7 f0.5/0.5         precharge split        NPV   857.7±3.1  EENS mean 0.000 max 0.000 worst-event 0.000  life 5.85  n_feasible=36
+Li+VRFB  H2+6@0.5 f0.5/0.8            precharge split        NPV   907.7±2.6  EENS mean 0.000 max 0.000 worst-event 0.000  life 6.00  n_feasible=51
+   Li-only  Li7h f0.6                    precharge split        NPV   823.3 EENS max 0.000
+   Li-only  Li7h f0.7                    precharge split        NPV   832.4 EENS max 0.000
+   Li-only  Li8h f0.4                    precharge split        NPV   834.7 EENS max 0.000
+   Li+Li    LiLi1+7@0.7 f0.5/0.5         precharge split        NPV   858.9 EENS max 0.000
+   Li+Li    LiLi2+6@0.7 f0.5/0.6         precharge split        NPV   861.6 EENS max 0.000
+   Li+Li    LiLi1+7@0.7 f0.5/0.6         precharge split        NPV   862.7 EENS max 0.000
+   Li+VRFB  H2+6@0.5 f0.5/0.7            precharge split        NPV   907.7 EENS max 0.000
+   Li+VRFB  H2+6@0.5 f0.5/0.6            precharge split        NPV   907.7 EENS max 0.000
+   Li+VRFB  H2+6@0.5 f0.5/0.5            precharge split        NPV   907.8 EENS max 0.000
+
+=== least-cost feasible design per architecture, EENS <= 60.0 MWh/yr on all 5 seeds ===
+Li-only  Li7h f0.4                    precharge split        NPV   814.9±3.6  EENS mean 3.681 max 18.403 worst-event 18.403  life 7.63  n_feasible=46
+Li+Li    LiLi2+6@0.7 f0.5/0.5         precharge split        NPV   857.7±3.1  EENS mean 0.000 max 0.000 worst-event 0.000  life 5.85  n_feasible=36
+Li+VRFB  H2+6@0.5 f0.5/0.8            precharge split        NPV   907.7±2.6  EENS mean 0.000 max 0.000 worst-event 0.000  life 6.00  n_feasible=52
+   Li-only  Li7h f0.5                    precharge split        NPV   818.8 EENS max 0.000
+   Li-only  Li7h f0.6                    precharge split        NPV   823.3 EENS max 0.000
+   Li-only  Li8h f0.3                    precharge split        NPV   831.5 EENS max 56.176
+   Li+Li    LiLi1+7@0.7 f0.5/0.5         precharge split        NPV   858.9 EENS max 0.000
+   Li+Li    LiLi2+6@0.7 f0.5/0.6         precharge split        NPV   861.6 EENS max 0.000
+   Li+Li    LiLi1+7@0.7 f0.5/0.6         precharge split        NPV   862.7 EENS max 0.000
+   Li+VRFB  H2+6@0.5 f0.5/0.7            precharge split        NPV   907.7 EENS max 0.000
+   Li+VRFB  H2+6@0.5 f0.5/0.6            precharge split        NPV   907.7 EENS max 0.000
+   Li+VRFB  H2+6@0.5 f0.5/0.5            precharge split        NPV   907.8 EENS max 0.000
+
+=== feasibility counts per architecture (EENS<=1 / <=10 / <=60 on all seeds; total designs) ===
+Li-only 40 40 46 48
+Li+Li 36 36 36 36
+Li+VRFB 48 51 52 52

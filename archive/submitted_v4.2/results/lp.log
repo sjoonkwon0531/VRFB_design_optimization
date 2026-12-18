@@ -1,0 +1,8 @@
+seed 0 Li-only Li7h f0.5        LP   33.24 M$/yr (EENS 0.00) rule   35.61 (EENS 0.00) gap 7.11%  [1s]
+seed 0 Li-only Li7h f0.6        LP   33.25 M$/yr (EENS 0.00) rule   35.99 (EENS 0.00) gap 8.24%  [1s]
+seed 0 Li+Li 2+6@0.7 f0.5/0.5   LP   32.66 M$/yr (EENS 0.00) rule   35.81 (EENS 0.00) gap 9.64%  [1s]
+seed 0 Li+VRFB 2+6@0.7 f0.5/0.8 LP   30.61 M$/yr (EENS 0.00) rule   34.04 (EENS 0.00) gap 11.22%  [1s]
+seed 1 Li-only Li7h f0.5        LP   33.19 M$/yr (EENS 0.00) rule   35.64 (EENS 0.00) gap 7.38%  [1s]
+seed 1 Li-only Li7h f0.6        LP   33.19 M$/yr (EENS 0.00) rule   36.05 (EENS 0.00) gap 8.62%  [1s]
+seed 1 Li+Li 2+6@0.7 f0.5/0.5   LP   32.67 M$/yr (EENS 0.00) rule   35.83 (EENS 0.00) gap 9.67%  [1s]
+seed 1 Li+VRFB 2+6@0.7 f0.5/0.8 LP   30.59 M$/yr (EENS 0.00) rule   34.03 (EENS 0.00) gap 11.26%  [1s]

@@ -1,0 +1,6 @@
+arch,design,NPV_mean,NPV_sd
+Li-only,Li7h f0.5,818.85,3.29
+Li-only,Li7h f0.6,823.31,3.33
+Li+Li,LiLi2+6@0.7 f0.5/0.5,857.69,3.09
+Li+VRFB,H2+6@0.5 f0.5/0.8,907.67,2.57
+Li+VRFB,H2+6@0.7 f0.5/0.8,912.27,2.81

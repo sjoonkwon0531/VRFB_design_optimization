@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+g3_cache.pkl
+code/aidc_data/
+*.log.tmp
+.DS_Store

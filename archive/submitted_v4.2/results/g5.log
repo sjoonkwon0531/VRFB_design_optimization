@@ -1,0 +1,20 @@
+seed 0 done
+seed 1 done
+seed 2 done
+seed 3 done
+seed 4 done
+seed 5 done
+seed 6 done
+seed 7 done
+seed 8 done
+seed 9 done
+
+=== ratio vs outcome (all designs, 10 seeds) ===
+events 560 with ENS>0: 3
+ENS>0 & chiE<1: 3  ENS>0 & chiE>=1: 0
+ENS=0 & chiE<1: 0
+min chiE among ENS=0: 1.0466750997621785  max chiE among ENS>0: 0.9352083787543518
+chiP min: 1.7896257552197221
+/home/claude/work/g5_ratios.py:52: RuntimeWarning: invalid value encountered in scalar divide
+  day=[o for o in OUT if o['pv_mean']>5]; print('daytime events:',len(day),' mean Edef_new/Edef_old:',np.mean([o['Edef']/o['Edef_old'] for o in day]))
+daytime events: 203  mean Edef_new/Edef_old: nan

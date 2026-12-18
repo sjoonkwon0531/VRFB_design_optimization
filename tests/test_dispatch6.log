@@ -1,0 +1,21 @@
+PASS energy balance (rfb)  residual -0.00000%
+PASS SOC bounds (rfb)
+PASS unserved only in events (rfb)  EENS 0.000
+PASS import cap (rfb)  max outside 130.00 MW
+PASS Li floor not drawn down when protected (rfb)  violations 0
+PASS event log consistency (rfb)
+PASS energy balance (li)  residual -0.00000%
+PASS SOC bounds (li)
+PASS unserved only in events (li)  EENS 0.000
+PASS import cap (li)  max outside 130.00 MW
+PASS Li floor not drawn down when protected (li)  violations 0
+PASS event log consistency (li)
+PASS energy balance (None)  residual 0.00000%
+PASS SOC bounds (None)
+PASS unserved only in events (None)  EENS 0.000
+PASS import cap (None)  max outside 130.00 MW
+PASS Li floor not drawn down when protected (None)  violations 0
+PASS event log consistency (None)
+PASS thermal loss = (1-eta_cell)P_c  eta_cell=0.9780
+PASS calendar multiplier reference =1
+ALL PASS

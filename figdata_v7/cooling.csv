@@ -1,0 +1,17 @@
+name,clim,q,pct
+H3+4@0.5 f0.5/0.9,Saudi (NEOM),1.0,7.66
+H3+4@0.5 f0.5/0.9,Saudi (NEOM),2.0,0.17
+H3+4@0.5 f0.5/0.9,Saudi (NEOM),2.5,0.06
+H3+4@0.5 f0.5/0.9,Saudi (NEOM),5.0,-0.02
+H3+4@0.5 f0.5/0.9,Virginia (PJM),1.0,5.14
+H3+4@0.5 f0.5/0.9,Virginia (PJM),2.0,0.12
+H3+4@0.5 f0.5/0.9,Virginia (PJM),2.5,0.05
+H3+4@0.5 f0.5/0.9,Virginia (PJM),5.0,-0.02
+Li7h f0.6,Saudi (NEOM),1.0,18.41
+Li7h f0.6,Saudi (NEOM),2.0,1.12
+Li7h f0.6,Saudi (NEOM),2.5,0.05
+Li7h f0.6,Saudi (NEOM),5.0,-0.00
+Li7h f0.6,Virginia (PJM),1.0,12.31
+Li7h f0.6,Virginia (PJM),2.0,0.14
+Li7h f0.6,Virginia (PJM),2.5,0.02
+Li7h f0.6,Virginia (PJM),5.0,-0.00

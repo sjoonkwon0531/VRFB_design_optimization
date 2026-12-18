@@ -2,7 +2,7 @@ import json, numpy as np
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 import figstyle; figstyle.apply(12); plt.rcParams.update({'axes.spines.top':False,'axes.spines.right':False,'figure.dpi':110})
 RED,CYAN,GREEN,NAVY='#D62728','#00A6D6','#2CA02C','#12324A'
-W='/home/claude/work/'
+W='work/'
 RR=json.load(open(W+'aidc_real_results.json')); AG=json.load(open(W+'agg_results.json'))
 ORDER=['IMG_B200_bs128','IMG_B200_bs512','IMG_B200_img128','IMG_B200_model512','IMG_H100_bs512','LLM_B200_8B_bs2','LLM_B200_1B_bs16','LLM_B200_8B_bs32','LLM_B200_8B_seq4096','LLM_H100_8B_bs32']
 LAB={'IMG_B200_bs128':'Diff. B200 b128','IMG_B200_bs512':'Diff. B200 b512','IMG_B200_img128':'Diff. B200 img128','IMG_B200_model512':'Diff. B200 model512','IMG_H100_bs512':'Diff. H100 b512','LLM_B200_8B_bs2':'LLaMA-8B B200 b2','LLM_B200_1B_bs16':'LLaMA-1B B200 b16','LLM_B200_8B_bs32':'LLaMA-8B B200 b32','LLM_B200_8B_seq4096':'LLaMA-8B B200 s4096','LLM_H100_8B_bs32':'LLaMA-8B H100 b32'}

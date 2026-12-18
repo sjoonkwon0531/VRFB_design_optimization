@@ -138,7 +138,7 @@ def configs(P):
 if __name__=='__main__':
     t0=time.time(); OUT={}
     runs=[(100,'multi'),(500,'multi'),(100,'sync')]
-    OLD=json.load(open('/home/claude/work/sim2_results.json'))
+    OLD=json.load(open('work/sim2_results.json'))
     for P,K in runs:
         agg=AGG['64' if K=='multi' else '1']
         load=make_load(P,K,seed=100+P); pv=make_pv(3.0*P,seed=200+P)
@@ -162,5 +162,5 @@ if __name__=='__main__':
                         OUT[key][f'{cn}|{rm}|{sm}']=dict(res={k:float(v) for k,v in rh.items()},eco=eh,be=be)
                         print(f'{key:22s} {cn} {rm:7s} {sm:5s} SS={rh["self_suff"]*100:5.1f} LiEFC {eh["efc_slow"]:4.0f}+{eh["efc_fast"]:4.0f} life {eh["li_life"]:4.1f} '
                               f'rfEFC {rh["rf_EFC"]:4.0f} rfLCOS {eh["rf_lcos"]:5.0f} pump {rh["pump_GWh"]:4.1f} uns {rh["unserved_MWh"]:5.0f} NPV {eh["npv_M"]:7.1f} ({(eh["npv_M"]/eb["npv_M"]-1)*100:+5.1f}%)  BE: ${be["capex_10h"]:4.0f}/kWh LCOS {be["rf_lcos"]:4.0f}',flush=True)
-    json.dump(OUT,open('/home/claude/work/sim2_results.json','w'),indent=1,default=float)
+    json.dump(OUT,open('work/sim2_results.json','w'),indent=1,default=float)
     print('elapsed',time.time()-t0)

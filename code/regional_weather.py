@@ -7,7 +7,7 @@ Outputs per region: hourly PV per kWp (8760), hourly T (8760), annual CF, temper
 Li-ion aging multipliers and VRFB chiller fraction.
 """
 import numpy as np, pandas as pd, pvlib, json, glob
-W='/home/claude/work/'
+W='work/'
 def pv_from_weather(df, lat, lon, tz=0):
     """df: hourly with ghi, dni, dhi, temp_air, wind_speed (index tz-aware). Returns AC per kWp (PVWatts, fixed tilt=lat*0.76, south)."""
     loc=pvlib.location.Location(lat,lon,tz=tz)

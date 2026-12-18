@@ -316,8 +316,8 @@ if __name__ == '__main__':
                       f'LiLife={eco["li_life_yr"]:4.1f}y  NPV={eco["npv_M"]:8.1f}M  LCOS={eco["lcos_usd_mwh"]:6.1f}  '
                       f'unsrv={res["unserved_MWh"]:7.1f}MWh  pump={res["pump_GWh"]:5.2f}GWh', flush=True)
                 if P == 100 and scen_name == 'curtail8':
-                    np.savez(f'/home/claude/work/trace_{cname}.npz', load=load, pv=pv, cap=cap, **tr)
+                    np.savez(f'work/trace_{cname}.npz', load=load, pv=pv, cap=cap, **tr)
                     OUT[P]['events'] = ev
         print(f'   band shares: {bs}   mean={load.mean():.1f} std={load.std():.1f}  pvCF={pv.mean()/(3*P):.3f}', flush=True)
-    json.dump(OUT, open('/home/claude/work/sim_results.json', 'w'), indent=1, default=float)
+    json.dump(OUT, open('work/sim_results.json', 'w'), indent=1, default=float)
     print('elapsed', time.time()-t0)
